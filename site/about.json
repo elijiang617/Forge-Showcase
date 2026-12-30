@@ -1,0 +1,14 @@
+{
+ "quiz-game": {"about": "A quiz with ten of twenty questions in a new order each time. Every answer is explained, and the end shows what is worth remembering."},
+ "aim-trainer": {"about": "Hit a target that jumps away, or keep the mouse on one that never stands still. Three levels, points for speed, and your accuracy at the end."},
+ "study-planner": {"about": "A plan for school or university in your browser: tasks with a date, sorted by when they are due, that you can tick off."},
+ "game-inventory": {"about": "A list of what you own in a game. Add, change, count, search and delete items, and save the list for a spreadsheet."},
+ "math-challenge": {"about": "Sixty seconds, four levels, as many answers as you can. The end shows your best row and the questions to look at again."},
+ "blender-stairs": {"about": "Give a height, and a script builds stairs in Blender with wood, stone, light and camera, and measures them."},
+ "article-organizer": {"about": "Goes through an invented newspaper that comes with it, lists each article once, and says what it did not read and why. It does not read the real internet."},
+ "memory-watcher": {"about": "Five small Python programs that use more and more memory, each next to a repaired one. It names the lines that hold the memory."},
+ "log-cleaner": {"about": "Takes tokens, passwords, email addresses and local paths out of a log, and shows the original next to the clean copy before you save it."},
+ "self-driving-car": {"about": "A simulated car on tracks that are made up new each time. It can be driven by its small camera picture, by a trained network, by a script or by you.", "good": "a driver that uses the picture gets only the picture and its own speed, and a test makes sure of it. The same seed and controls always give the same drive."},
+ "pig-dice": {"about": "The old dice game Pig for two people at one computer. Roll as often as you like, but a 1 loses the points of the turn."},
+ "chart-reader": {"about": "Opens a CSV file and shows how often each size occurs, how the values follow each other, and the average, median, range and spread."}
+}

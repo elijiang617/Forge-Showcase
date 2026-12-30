@@ -1,0 +1,44 @@
+{
+  "name": "Model stairs",
+  "order": 6,
+  "version": "1.1.0",
+  "wish": "Make procedural stairs in Blender.",
+  "how": "Codex-authored written specification → Claude Code development session",
+  "libraries": [
+    "Python",
+    "Blender (bpy)"
+  ],
+  "start": "make.py",
+  "launch": {
+    "kind": "Blender scene",
+    "file": "make.py"
+  },
+  "review": "First: needs work. Every confirmed finding is fixed, and no second review was done",
+  "tests": [
+    {
+      "name": "Shape, without Blender",
+      "with": "python",
+      "args": [
+        "-B",
+        "-m",
+        "unittest",
+        "tests.test_shape"
+      ]
+    },
+    {
+      "name": "Build, save, reopen and rerun in Blender",
+      "with": "python",
+      "args": [
+        "-B",
+        "-m",
+        "unittest",
+        "tests.test_blender"
+      ]
+    }
+  ],
+  "not tested": [
+    "Other versions than Blender 5.3.1",
+    "Printing the shape",
+    "Stairs with a landing or a turn: they do not exist yet"
+  ]
+}

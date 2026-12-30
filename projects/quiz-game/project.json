@@ -1,0 +1,16 @@
+{
+  "name": "Ten Cards",
+  "order": 1,
+  "version": "1.0.1",
+  "wish": "Make me a quiz game.",
+  "how": "Codex-authored written specification → Claude Code development session",
+  "libraries": ["HTML", "CSS", "JavaScript"],
+  "start": "index.html",
+  "launch": {"kind": "web page", "file": "index.html"},
+  "review": "Passed, with one small finding that is fixed",
+  "tests": [
+    {"name": "Rules of the quiz", "with": "node", "args": ["--test", "tests/quiz.test.js"]},
+    {"name": "The page in a real browser", "with": "node", "args": ["--test", "tests/page.test.mjs"]}
+  ],
+  "not tested": ["Firefox and Safari", "A screen reader, only the labels it would read", "Whether the questions are fun: no other person has played it"]
+}

@@ -1,0 +1,4 @@
+pygame-ce 2.5.9 is under the GNU Lesser General Public License, version 2.1. Its text is in pygame-ce.txt beside this file.
+
+The unchanged source: https://github.com/pygame-community/pygame-ce/tree/2.5.9
+The program loads it from "_internal\pygame". You may replace that folder with a version of your own.

@@ -1,0 +1,23 @@
+// Every question was written for this game. `right` is the position of the right answer before shuffling.
+(function (root, make) { const data = make(); if (typeof module === "object") module.exports = data; else root.QUESTIONS = data; })(this, () => [
+  { id: "n1", topic: "Nature", text: "Which of these animals sleeps hanging upside down?", answers: ["Bat", "Owl", "Squirrel", "Gecko"], right: 0, why: "A bat's feet lock by its own weight, so hanging costs no strength." },
+  { id: "n2", topic: "Nature", text: "What do bees collect from flowers to make honey?", answers: ["Dew", "Nectar", "Sap", "Pollen only"], right: 1, why: "Nectar is sugary water. Bees dry it until it becomes honey." },
+  { id: "n3", topic: "Nature", text: "How many hearts does an octopus have?", answers: ["One", "Two", "Three", "Eight"], right: 2, why: "Two pump blood through the gills, and one through the rest of the body." },
+  { id: "n4", topic: "Nature", text: "Which part of a plant takes in most of its water?", answers: ["Leaves", "Flowers", "Bark", "Roots"], right: 3, why: "Fine hairs on the roots take water out of the soil." },
+  { id: "s1", topic: "Space", text: "Which planet is closest to the Sun?", answers: ["Venus", "Mercury", "Mars", "Earth"], right: 1, why: "Mercury needs only 88 days for one trip around the Sun." },
+  { id: "s2", topic: "Space", text: "Why does the Moon seem to change its shape?", answers: ["Earth's shadow covers it each month", "It shrinks and grows", "We see different parts of its sunlit side", "Clouds cover it"], right: 2, why: "The Sun lights one half of the Moon. We see more or less of that half as it moves around us." },
+  { id: "s3", topic: "Space", text: "What is the Sun?", answers: ["A star", "A planet", "A comet", "A burning moon"], right: 0, why: "It is a middle-sized star. The others look small because they are so far away." },
+  { id: "s4", topic: "Space", text: "Which planet has a day longer than its year?", answers: ["Jupiter", "Saturn", "Mars", "Venus"], right: 3, why: "Venus turns once in 243 Earth days and goes around the Sun in 225." },
+  { id: "m1", topic: "Numbers", text: "What is a quarter of 100?", answers: ["20", "25", "40", "75"], right: 1, why: "Half of 100 is 50, and half of 50 is 25." },
+  { id: "m2", topic: "Numbers", text: "Which of these is a prime number?", answers: ["21", "27", "29", "33"], right: 2, why: "21, 27 and 33 can all be divided by 3. Only 1 and 29 divide 29." },
+  { id: "m3", topic: "Numbers", text: "How many corners does a cube have?", answers: ["8", "6", "12", "4"], right: 0, why: "A cube has 8 corners, 6 faces and 12 edges." },
+  { id: "m4", topic: "Numbers", text: "You flip a fair coin and get heads five times. How likely is heads next?", answers: ["Less than half", "More than half", "Impossible", "Exactly half"], right: 3, why: "The coin remembers nothing. Each flip is one half again." },
+  { id: "w1", topic: "Words", text: "Which word means the opposite of 'ancient'?", answers: ["Dusty", "Modern", "Huge", "Quiet"], right: 1, why: "Ancient means very old. Modern means of today." },
+  { id: "w2", topic: "Words", text: "Which of these words reads the same backwards?", answers: ["Banana", "Window", "Level", "Mirror"], right: 2, why: "Such a word is called a palindrome." },
+  { id: "w3", topic: "Words", text: "What is a word that sounds like its meaning, such as 'buzz'?", answers: ["Onomatopoeia", "Metaphor", "Synonym", "Rhyme"], right: 0, why: "Splash, hiss and clang are others." },
+  { id: "w4", topic: "Words", text: "Which sentence is a question?", answers: ["Close the door.", "What a day!", "I wonder.", "Who is there?"], right: 3, why: "It asks for an answer and ends with a question mark." },
+  { id: "e1", topic: "World", text: "Which is the largest ocean?", answers: ["Atlantic", "Pacific", "Indian", "Arctic"], right: 1, why: "The Pacific is larger than all land on Earth together." },
+  { id: "e2", topic: "World", text: "On which continent is the Sahara?", answers: ["Asia", "Australia", "Africa", "South America"], right: 2, why: "It covers most of the north of Africa." },
+  { id: "e3", topic: "World", text: "What does a compass needle point to?", answers: ["Magnetic north", "The nearest coast", "The Sun", "The highest mountain"], right: 0, why: "The needle is a small magnet, and it follows Earth's own magnetic field." },
+  { id: "e4", topic: "World", text: "Which of these is a river?", answers: ["Everest", "Gobi", "Baikal", "Danube"], right: 3, why: "Everest is a mountain, Gobi a desert and Baikal a lake." },
+]);

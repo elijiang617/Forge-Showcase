@@ -1,0 +1,212 @@
+{
+ "quiz-game/start": {
+  "caption": "The first card",
+  "wide": 1100,
+  "high": 800,
+  "sha256": "bbba2036932127ad1f20f2f29b4d6db70bc45adca181faeebba7d6c6eae0c068",
+  "reviewed": true
+ },
+ "quiz-game/active": {
+  "caption": "A wrong answer is explained",
+  "wide": 1100,
+  "high": 800,
+  "sha256": "3c421b5e80bfe9c6f22c991da3bb22e1a099ee582772898d3f86d268b973276e",
+  "reviewed": true
+ },
+ "quiz-game/done": {
+  "caption": "The result, by subject",
+  "wide": 1100,
+  "high": 800,
+  "sha256": "2f64edf5d1d3816ce105309b8aee8004495cb58af75f566f3507145136eef862",
+  "reviewed": true
+ },
+ "aim-trainer/start": {
+  "caption": "Choose a mode and a level",
+  "wide": 960,
+  "high": 640,
+  "sha256": "fcd4363b1bad026f73cb5a4da4d6a99fe59de9435465f7c51688cd9e47351ec8",
+  "reviewed": true
+ },
+ "aim-trainer/active": {
+  "caption": "A round in the Click mode",
+  "wide": 960,
+  "high": 640,
+  "sha256": "7273ffdb0f15e88256784f893b4c38af49007dee2f1d25f432fcdac7d5487b03",
+  "reviewed": true
+ },
+ "aim-trainer/done": {
+  "caption": "The result of a round",
+  "wide": 960,
+  "high": 640,
+  "sha256": "275bbcb7cdb97a30e292d18380bd10b7281ecc21cd76f1272c1ea1fd7e2024d6",
+  "reviewed": true
+ },
+ "study-planner/start": {
+  "caption": "An empty plan",
+  "wide": 1100,
+  "high": 800,
+  "sha256": "724bb35d854c08d150206b5e1d9258146fdf6ee64950c420e3e8d53409f84795",
+  "reviewed": true
+ },
+ "study-planner/active": {
+  "caption": "Tasks by when they are due",
+  "wide": 1100,
+  "high": 800,
+  "sha256": "8f5784307277236c93cc4c8b644a0ee38fb8ef9bf852c5117d15cdb751af19f0",
+  "reviewed": true
+ },
+ "study-planner/done": {
+  "caption": "Finished tasks",
+  "wide": 1100,
+  "high": 800,
+  "sha256": "94c6c155f2690eecb3843436b5b8a6879b50f25c61dac3a6f4b7d5df9056eaae",
+  "reviewed": true
+ },
+ "game-inventory/start": {
+  "caption": "An empty inventory",
+  "wide": 900,
+  "high": 591,
+  "sha256": "c5f2090441838872add0a2530c6d2ba3c6f053c5d2cad18f2662e5ba2ba5651a",
+  "reviewed": true
+ },
+ "game-inventory/active": {
+  "caption": "Nine invented items",
+  "wide": 900,
+  "high": 591,
+  "sha256": "e66b057b249ae0fb0dd8ec0aa5332c0f140a239fd8805a73031abdabfb7c6c7a",
+  "reviewed": true
+ },
+ "game-inventory/done": {
+  "caption": "A wrong number is refused",
+  "wide": 640,
+  "high": 491,
+  "sha256": "d5bed08cee45ef7c8174368372af0975f909f96a680f110024dc188d507c2c15",
+  "reviewed": true
+ },
+ "math-challenge/start": {
+  "caption": "Four levels",
+  "wide": 560,
+  "high": 531,
+  "sha256": "d2acb058b8ae7e6cd07fd328766a596094b7c68fdeeb3e0ba749b86ebecd9c8b",
+  "reviewed": true
+ },
+ "math-challenge/active": {
+  "caption": "Against the clock",
+  "wide": 560,
+  "high": 531,
+  "sha256": "9c8de1938cb081bf6cf25fec8a5402c35036b5ca7f179d553ea828913786e467",
+  "reviewed": true
+ },
+ "math-challenge/done": {
+  "caption": "What to look at again",
+  "wide": 560,
+  "high": 531,
+  "sha256": "b18f74c83c4b80b8da2bd58f6c9b526e38bd6965a506f866d01969b0554d616f",
+  "reviewed": true
+ },
+ "blender-stairs/start": {
+  "caption": "Rendered in Blender, from the side",
+  "wide": 960,
+  "high": 720,
+  "sha256": "a783b609d1d31a952339ca46968b4154b213510cccb4ff81c7cf84e6a1d357ed",
+  "reviewed": true
+ },
+ "blender-stairs/active": {
+  "caption": "Rendered in Blender, from the front",
+  "wide": 960,
+  "high": 720,
+  "sha256": "1da4ace96748f14476f18c5994f20b46e13714fd2103d2a09abe90a80f0ffe4e",
+  "reviewed": true
+ },
+ "article-organizer/start": {
+  "caption": "Before reading the invented site",
+  "wide": 940,
+  "high": 671,
+  "sha256": "d2587aadc5c722bda4465582fa1016e1ea4888c607e1185f424ee1ca714961b3",
+  "reviewed": true
+ },
+ "article-organizer/done": {
+  "caption": "Seven articles, and what was not read",
+  "wide": 940,
+  "high": 671,
+  "sha256": "8921fbbe95d60893f1c3ffc6f69d7cfae790b9d10f60e7c1f199d6e3b6c1b5d3",
+  "reviewed": true
+ },
+ "memory-watcher/start": {
+  "caption": "Choose an example",
+  "wide": 920,
+  "high": 791,
+  "sha256": "e983c97e3fa2c82ff688f39fe9822fd13bac744688531c998d5446ba4b1c309f",
+  "reviewed": true
+ },
+ "memory-watcher/done": {
+  "caption": "Before and after the repair",
+  "wide": 920,
+  "high": 791,
+  "sha256": "e5154f4f6ccac3ffa738da681244d1fe3da51b8e86c07c66d5d1e4b7be5ca546",
+  "reviewed": true
+ },
+ "log-cleaner/start": {
+  "caption": "Before a log is opened",
+  "wide": 1040,
+  "high": 791,
+  "sha256": "bbf044ddb5b4d2ccaaf3480e62d61991b7f947ed7f6ef5441bddf24959648f09",
+  "reviewed": true
+ },
+ "log-cleaner/done": {
+  "caption": "An invented log and its clean copy",
+  "wide": 1040,
+  "high": 791,
+  "sha256": "757e7d80df247925ffb17aa06b0c529b698406720b660b57d4e9e5f93771dc2b",
+  "reviewed": true
+ },
+ "self-driving-car/start": {
+  "caption": "The start of a lap, driven by the picture alone",
+  "wide": 1120,
+  "high": 731,
+  "sha256": "b1678562a76b11eacaf163ad53b4ea807a4b7f4c2de2f75cc0ec131b7c1b091f",
+  "reviewed": true
+ },
+ "self-driving-car/active": {
+  "caption": "Twelve seconds into a lap, on another track",
+  "wide": 1120,
+  "high": 731,
+  "sha256": "bed9abbad4c1dbd867a16934023dc98427415274d0904171f3149ae272507c20",
+  "reviewed": true
+ },
+ "pig-dice/start": {
+  "caption": "Two players, one computer",
+  "wide": 1100,
+  "high": 800,
+  "sha256": "664aec43320ad69728f5b6a78ee18d29f2e0d676c580d3eb1a8aa8e6d9fa624c",
+  "reviewed": true
+ },
+ "pig-dice/active": {
+  "caption": "Roll again, or hold?",
+  "wide": 1100,
+  "high": 800,
+  "sha256": "60ea4b229a9a024c97855cbc1a15234977adf7f907ff9e3af1e45821535c5b89",
+  "reviewed": true
+ },
+ "pig-dice/done": {
+  "caption": "The winner",
+  "wide": 1100,
+  "high": 800,
+  "sha256": "0179f3974e11ac9f73da63f6e6e635375410bfb8d4b4388217794f7b00e8bb85",
+  "reviewed": true
+ },
+ "chart-reader/start": {
+  "caption": "The invented example",
+  "wide": 1080,
+  "high": 771,
+  "sha256": "26905c8294991b70e43be2fc0bf263681eb8a34e557f99a648bdd68f1d0bd637",
+  "reviewed": true
+ },
+ "chart-reader/active": {
+  "caption": "A small file of one's own",
+  "wide": 900,
+  "high": 671,
+  "sha256": "bfbf798c1c911b7d2d374a8121f1ef46ceef6f485a8da360b1ca626580b1821f",
+  "reviewed": true
+ }
+}

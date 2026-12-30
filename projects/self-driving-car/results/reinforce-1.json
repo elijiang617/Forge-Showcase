@@ -1,0 +1,19 @@
+{
+ "method": "reinforce",
+ "seed": 1,
+ "minutes": 4.0,
+ "tracks": [
+  0,
+  59
+ ],
+ "torch": "2.16.0",
+ "numpy": "2.6.0",
+ "physics": 1,
+ "points": {
+  "crash": -20.0,
+  "lap": 50.0,
+  "idle": -10.0,
+  "jerk": -0.05,
+  "new metre": 1.0
+ }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Memory watcher",
+  "order": 8,
+  "version": "1.2.0",
+  "wish": "Show me why my Python app uses more memory over time.",
+  "how": "Codex-authored written specification → Claude Code development session",
+  "libraries": ["Python", "tracemalloc", "Tkinter"],
+  "start": "main.pyw",
+  "launch": {"kind": "desktop program", "file": "main.pyw"},
+  "review": "Twice: needs work. The findings of both are fixed. No third review was done",
+  "tests": [
+    {"name": "Examples and measuring, in real programs", "with": "python", "args": ["-B", "-m", "unittest", "tests.test_measure"]},
+    {"name": "The window, beside the screen", "with": "python", "args": ["-B", "-m", "unittest", "tests.test_window"]}
+  ],
+  "not tested": ["Apps of other people, on purpose", "Memory that a library takes outside Python", "Longer than 400 rounds", "A computer that is not Windows"]
+}

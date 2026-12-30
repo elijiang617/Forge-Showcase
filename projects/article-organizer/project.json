@@ -1,0 +1,16 @@
+{
+  "name": "Article organizer",
+  "order": 7,
+  "version": "1.2.0",
+  "wish": "Organize a website's public articles.",
+  "how": "Codex-authored written specification → Claude Code development session",
+  "libraries": ["Python", "SQLite", "Tkinter", "html.parser"],
+  "start": "main.pyw",
+  "launch": {"kind": "desktop program", "file": "main.pyw"},
+  "review": "Twice: needs work. The findings of both are fixed. No third review was done",
+  "tests": [
+    {"name": "Pages, rules and storage", "with": "python", "args": ["-B", "-m", "unittest", "tests.test_articles"]},
+    {"name": "The window, beside the screen", "with": "python", "args": ["-B", "-m", "unittest", "tests.test_window"]}
+  ],
+  "not tested": ["A real website, on purpose", "Pages that need JavaScript", "More than a few hundred pages"]
+}

@@ -1,0 +1,314 @@
+[
+ {
+  "file": "aim-trainer-1.1.0-source.zip",
+  "project": "aim-trainer",
+  "kind": "source",
+  "bytes": 14488,
+  "sha256": "db9d3ced03300f2f4a328aee624ee5d8e7c67da9d947d45720c9c8b16de96393",
+  "start": "Start aim trainer.cmd",
+  "needs": [
+   "Python",
+   "pygame-ce"
+  ],
+  "tested": "Unpacked and compared with the source",
+  "works": true
+ },
+ {
+  "file": "aim-trainer-1.1.0-windows-x64.zip",
+  "project": "aim-trainer",
+  "kind": "windows",
+  "bytes": 32808073,
+  "sha256": "bd7537ae24136c332ab8cb1a952286775d5492bd01a981a2ca9ff235f8fdb49c",
+  "start": "Aim trainer.exe",
+  "needs": [
+   "Windows 10 or 11, 64 bit"
+  ],
+  "holds": "Python, pygame-ce, NumPy",
+  "signed": false,
+  "tested": "Unpacked, started in 1.3 s with the window \"Aim trainer\", closed",
+  "works": true
+ },
+ {
+  "file": "article-organizer-1.2.0-source.zip",
+  "project": "article-organizer",
+  "kind": "source",
+  "bytes": 27661,
+  "sha256": "03944863a48f3a0eeca22d936456d0636dfa2a05337e895146865c77922349c6",
+  "start": "main.pyw",
+  "needs": [
+   "Python",
+   "SQLite",
+   "Tkinter",
+   "html.parser"
+  ],
+  "tested": "Unpacked and compared with the source",
+  "works": true
+ },
+ {
+  "file": "article-organizer-1.2.0-windows-x64.zip",
+  "project": "article-organizer",
+  "kind": "windows",
+  "bytes": 12915269,
+  "sha256": "b748fc9f5039bb3c20af1c8cedc7f0226f0a28f7c80f72a5a74d8d9740f83b98",
+  "start": "Article organizer.exe",
+  "needs": [
+   "Windows 10 or 11, 64 bit"
+  ],
+  "holds": "Python",
+  "signed": false,
+  "tested": "Unpacked, started in 1.1 s with the window \"Article organizer\", closed",
+  "works": true
+ },
+ {
+  "file": "blender-stairs-1.1.0-scene.zip",
+  "project": "blender-stairs",
+  "kind": "scene",
+  "bytes": 1569058,
+  "sha256": "d271491b2954e7935bd9f0fe0a93ef65243139c03341f5bfbc1347ee5c53339b",
+  "start": "stairs.blend",
+  "needs": [
+   "Blender 5.3.1 or newer, or any viewer for GLB files"
+  ],
+  "works": true,
+  "tested": "Opened in Blender 5.3.1: 20 objects"
+ },
+ {
+  "file": "blender-stairs-1.1.0-source.zip",
+  "project": "blender-stairs",
+  "kind": "source",
+  "bytes": 14782,
+  "sha256": "1a073d4ee8a47fa31bd83e57e230e66196e7c0f8a670136efb065d5056323c5d",
+  "start": "make.py",
+  "needs": [
+   "Python",
+   "Blender (bpy)"
+  ],
+  "tested": "Unpacked and compared with the source",
+  "works": true
+ },
+ {
+  "file": "chart-reader-1.1.0-source.zip",
+  "project": "chart-reader",
+  "kind": "source",
+  "bytes": 24278,
+  "sha256": "33276d9e8bb9e57bb7c46e3a780ece182c300a8cce37b30e97cad55ae9440b06",
+  "start": "main.pyw",
+  "needs": [
+   "Python",
+   "Tkinter"
+  ],
+  "tested": "Unpacked and compared with the source",
+  "works": true
+ },
+ {
+  "file": "chart-reader-1.1.0-windows-x64.zip",
+  "project": "chart-reader",
+  "kind": "windows",
+  "bytes": 11861277,
+  "sha256": "200c527ee734feabeb7859de0d0790d86a8b1b1e810a413acbb06763a5e3ecbb",
+  "start": "Chart reader.exe",
+  "needs": [
+   "Windows 10 or 11, 64 bit"
+  ],
+  "holds": "Python",
+  "signed": false,
+  "tested": "Unpacked, started in 0.9 s with the window \"Chart reader\", closed",
+  "works": true
+ },
+ {
+  "file": "game-inventory-1.2.0-source.zip",
+  "project": "game-inventory",
+  "kind": "source",
+  "bytes": 17290,
+  "sha256": "532f46c4b844b7c0d89b31f8d5c25ad40f9bc49eb8eddd4b82062fec22cf65cd",
+  "start": "main.pyw",
+  "needs": [
+   "Python",
+   "SQLite",
+   "Tkinter"
+  ],
+  "tested": "Unpacked and compared with the source",
+  "works": true
+ },
+ {
+  "file": "game-inventory-1.2.0-windows-x64.zip",
+  "project": "game-inventory",
+  "kind": "windows",
+  "bytes": 12810299,
+  "sha256": "f9a028260bd7520dea1ae06938c300fa3e59beae9126a5aad86b8d2e1ebc8c4e",
+  "start": "Game inventory.exe",
+  "needs": [
+   "Windows 10 or 11, 64 bit"
+  ],
+  "holds": "Python",
+  "signed": false,
+  "tested": "Unpacked, started in 0.9 s with the window \"Game inventory\", closed",
+  "works": true
+ },
+ {
+  "file": "log-cleaner-1.2.0-source.zip",
+  "project": "log-cleaner",
+  "kind": "source",
+  "bytes": 24131,
+  "sha256": "2687db5eb51d37ed6a475cb20615b8ac00393b386432d2269caf1908b3d52e28",
+  "start": "main.pyw",
+  "needs": [
+   "Python",
+   "re",
+   "Tkinter"
+  ],
+  "tested": "Unpacked and compared with the source",
+  "works": true
+ },
+ {
+  "file": "log-cleaner-1.2.0-windows-x64.zip",
+  "project": "log-cleaner",
+  "kind": "windows",
+  "bytes": 11851914,
+  "sha256": "4a86a5d0dabab84afc18c44541c02d30df8164d072917429afb3759890a6a8f8",
+  "start": "Log cleaner.exe",
+  "needs": [
+   "Windows 10 or 11, 64 bit"
+  ],
+  "holds": "Python",
+  "signed": false,
+  "tested": "Unpacked, started in 0.7 s with the window \"Log cleaner\", closed",
+  "works": true
+ },
+ {
+  "file": "math-challenge-1.0.1-source.zip",
+  "project": "math-challenge",
+  "kind": "source",
+  "bytes": 9823,
+  "sha256": "8aa7f758435c20a77daa6d3a2d38c54f3103c526a543a80d0012bc1a64dbe5f2",
+  "start": "main.pyw",
+  "needs": [
+   "Python",
+   "Tkinter"
+  ],
+  "tested": "Unpacked and compared with the source",
+  "works": true
+ },
+ {
+  "file": "math-challenge-1.0.1-windows-x64.zip",
+  "project": "math-challenge",
+  "kind": "windows",
+  "bytes": 11801969,
+  "sha256": "03f5f8659698c1b85ca06ee67cbfc13f91b8f472950cab3cc5bb109237f15325",
+  "start": "Math challenge.exe",
+  "needs": [
+   "Windows 10 or 11, 64 bit"
+  ],
+  "holds": "Python",
+  "signed": false,
+  "tested": "Unpacked, started in 0.7 s with the window \"Math challenge\", closed",
+  "works": true
+ },
+ {
+  "file": "memory-watcher-1.2.0-source.zip",
+  "project": "memory-watcher",
+  "kind": "source",
+  "bytes": 20969,
+  "sha256": "75bd2135bd94156244cc2658c7c20ff01e738d256a7e07ce405396b67473e805",
+  "start": "main.pyw",
+  "needs": [
+   "Python",
+   "tracemalloc",
+   "Tkinter"
+  ],
+  "tested": "Unpacked and compared with the source",
+  "works": true
+ },
+ {
+  "file": "memory-watcher-1.2.0-windows-x64.zip",
+  "project": "memory-watcher",
+  "kind": "windows",
+  "bytes": 12000789,
+  "sha256": "7c0be7d2a9c04e1b979047c67166564308c688f0257b949cfb19242645cd7168",
+  "start": "Memory watcher.exe",
+  "needs": [
+   "Windows 10 or 11, 64 bit"
+  ],
+  "holds": "Python",
+  "signed": false,
+  "tested": "Unpacked, started in 0.9 s with the window \"Memory watcher\", closed",
+  "works": true
+ },
+ {
+  "file": "pig-dice-1.1.0-source.zip",
+  "project": "pig-dice",
+  "kind": "source",
+  "bytes": 13686,
+  "sha256": "d3cb13728cfe3ad5dccde82efd70855d2e36966bb9cc85256ae0762f010a1176",
+  "start": "index.html",
+  "needs": [
+   "HTML",
+   "CSS",
+   "JavaScript"
+  ],
+  "tested": "Unpacked and compared with the source",
+  "works": true
+ },
+ {
+  "file": "quiz-game-1.0.1-source.zip",
+  "project": "quiz-game",
+  "kind": "source",
+  "bytes": 12690,
+  "sha256": "88f3923965f739c9a87d9b6e7effec08892e333ff35bd4ab6744c318ce2b95fd",
+  "start": "index.html",
+  "needs": [
+   "HTML",
+   "CSS",
+   "JavaScript"
+  ],
+  "tested": "Unpacked and compared with the source",
+  "works": true
+ },
+ {
+  "file": "self-driving-car-0.3.2-source.zip",
+  "project": "self-driving-car",
+  "kind": "source",
+  "bytes": 43945,
+  "sha256": "938581bea4549282c85afed73d12348783c78908082cbb65654e1da194fdebd1",
+  "start": "main.pyw",
+  "needs": [
+   "Python",
+   "NumPy",
+   "Tkinter",
+   "Gymnasium",
+   "PyTorch"
+  ],
+  "tested": "Unpacked and compared with the source",
+  "works": true
+ },
+ {
+  "file": "self-driving-car-0.3.2-windows-x64.zip",
+  "project": "self-driving-car",
+  "kind": "windows",
+  "bytes": 25588691,
+  "sha256": "12317095853eef45f88d3c11a55f2dd1176b7823bc3dc9156baf48a50b34d774",
+  "start": "Self-driving car.exe",
+  "needs": [
+   "Windows 10 or 11, 64 bit"
+  ],
+  "holds": "Python, NumPy",
+  "signed": false,
+  "tested": "Unpacked, started in 1.1 s with the window \"Self-driving car\", closed",
+  "works": true
+ },
+ {
+  "file": "study-planner-1.2.0-source.zip",
+  "project": "study-planner",
+  "kind": "source",
+  "bytes": 102208,
+  "sha256": "0d441966cc621a55565ded9e71dc9cdc65da9eb7bad7f8b6f119093f2b04875a",
+  "start": "dist/index.html",
+  "needs": [
+   "React 19",
+   "TypeScript",
+   "Vite"
+  ],
+  "tested": "Unpacked and compared with the source",
+  "works": true
+ }
+]

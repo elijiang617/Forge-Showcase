@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'">
+<title>Pig, a dice game for two</title>
+<style>
+:root { --paper:#f4efe4; --ink:#23201b; --soft:#625b50; --line:#cfc5b2; --one:#a63d25; --two:#1b5f6b; --die:#fffdf8; --pip:#23201b; color-scheme:light; }
+@media (prefers-color-scheme:dark) { :root { --paper:#1d1b18; --ink:#f1eadc; --soft:#b3a994; --line:#47423a; --one:#b4472d; --two:#216f7c; --die:#efe7d6; --pip:#1d1b18; color-scheme:dark; } }
+* { box-sizing:border-box; margin:0; }
+body { min-height:100vh; background:var(--paper); color:var(--ink); font:17px/1.45 Georgia, "Times New Roman", serif; display:grid; place-items:center; padding:16px; }
+main { width:100%; max-width:680px; display:grid; gap:18px; }
+header { display:flex; flex-wrap:wrap; gap:4px 16px; align-items:baseline; justify-content:space-between; }
+h1 { font-size:34px; line-height:1.1; letter-spacing:-.02em; }
+header p { color:var(--soft); }
+.players { display:grid; grid-template-columns:1fr 1fr; gap:12px; }
+.player { min-width:0; border:2px solid var(--line); border-radius:14px; padding:14px 16px 16px; color:var(--soft); }
+.player h2 { font-size:17px; font-weight:normal; }
+.player b { display:block; font-size:64px; line-height:1.1; font-weight:normal; font-variant-numeric:lining-nums tabular-nums; }
+.player small { display:block; min-height:1.45em; font-size:15px; }
+.way { height:6px; border-radius:3px; background:var(--line); margin-top:10px; overflow:hidden; }
+.way i { display:block; height:100%; width:0; background:currentColor; }
+.player.on { color:#fff; }
+.player.on:nth-child(1) { background:var(--one); border-color:var(--one); }
+.player.on:nth-child(2) { background:var(--two); border-color:var(--two); }
+.player.on .way { background:rgb(255 255 255 / .3); }
+.table { display:flex; gap:20px; align-items:center; min-height:104px; }
+.die { flex:none; width:96px; height:96px; padding:13px; border-radius:18px; background:var(--die); border:2px solid var(--line); display:grid; grid-template:repeat(3, 1fr) / repeat(3, 1fr); place-items:center; }
+.die i { width:16px; height:16px; border-radius:50%; background:var(--pip); visibility:hidden; }
+.die i.on { visibility:visible; }
+.die.bad { border-color:var(--one); }
+.turn { min-width:0; }
+.turn b { font-size:30px; line-height:1.2; font-weight:normal; }
+.keys { display:grid; grid-template-columns:1fr 1fr; gap:12px; }
+button { font:inherit; font-size:20px; min-height:56px; border-radius:12px; border:2px solid var(--ink); background:transparent; color:inherit; cursor:pointer; }
+#roll { background:var(--ink); color:var(--paper); }
+button:disabled { opacity:.4; cursor:default; }
+button:focus-visible { outline:4px solid #d9962b; outline-offset:3px; }
+footer { display:flex; flex-wrap:wrap; gap:12px 20px; align-items:center; justify-content:space-between; border-top:1px solid var(--line); padding-top:14px; color:var(--soft); }
+footer p { flex:1 1 300px; font-size:15px; }
+#fresh { font-size:16px; min-height:44px; padding:0 18px; border-width:1px; color:var(--ink); }
+.thrown { animation:thrown .22s ease-out; }
+@keyframes thrown { from { transform:rotate(-14deg) scale(.86); } }
+@media (prefers-reduced-motion:reduce) { .thrown { animation:none; } }
+@media (max-width:420px) { .player { padding:10px 12px 12px; } .player b { font-size:48px; } .table { gap:14px; } .die { width:80px; height:80px; padding:10px; } .die i { width:13px; height:13px; } .turn b { font-size:25px; } }
+</style>
+<body>
+<main>
+  <header><h1>Pig</h1><p>First to bank 100 wins</p></header>
+  <section class="players" aria-label="Scores">
+    <div class="player"><h2>Player 1</h2><b></b><small></small><div class="way" aria-hidden="true"><i></i></div></div>
+    <div class="player"><h2>Player 2</h2><b></b><small></small><div class="way" aria-hidden="true"><i></i></div></div>
+  </section>
+  <section class="table" aria-label="This turn">
+    <div class="die" id="die" role="img"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <div class="turn"><b id="turn"></b><p id="said" role="status"></p></div>
+  </section>
+  <div class="keys"><button id="roll" type="button">Roll</button><button id="hold" type="button">Hold</button></div>
+  <footer>
+    <p>Roll as often as you like. 2 to 6 add to this turn. A 1 loses the points of this turn, and the other player goes on. Hold puts them in your bank, where they are safe.</p>
+    <button id="fresh" type="button">New game</button>
+  </footer>
+</main>
+<noscript>This game needs JavaScript. Turn it on and load the page again.</noscript>
+<script id="rules">
+/** The rules, without the page. `die` gives the next throw, so a test can decide it. */
+function pig(die = () => 1 + Math.floor(Math.random() * 6)) {
+  const GOAL = 100, fresh = () => ({ banked:[0, 0], active:0, turn:0, last:null, winner:null, happened:null });
+  const g = {
+    ...fresh(),
+    /** One throw. Gives false when the game is over. */
+    roll() {
+      if (g.winner !== null) return false;
+      const n = die(), by = g.active; if (!Number.isInteger(n) || n < 1 || n > 6) throw new RangeError(`A die cannot show ${n}`);
+      g.last = n;
+      if (n > 1) { g.turn += n; g.happened = { what:"rolled", by, n }; } else { g.happened = { what:"lost", by, points:g.turn }; g.turn = 0; g.active = 1 - by; }
+      return true;
+    },
+    /** Bank this turn, also one without points. */
+    hold() {
+      if (g.winner !== null) return false;
+      const by = g.active; g.banked[by] += g.turn; g.happened = { what:"banked", by, points:g.turn }; g.turn = 0;
+      if (g.banked[by] >= GOAL) g.winner = by; else g.active = 1 - by;
+      return true;
+    },
+    restart() { Object.assign(g, fresh()); },
+  };
+  return g;
+}
+</script>
+<script>
+const $ = id => document.getElementById(id), game = pig(), PIPS = [[], [4], [0, 8], [0, 4, 8], [0, 2, 6, 8], [0, 2, 4, 6, 8], [0, 2, 3, 5, 6, 8]];
+const name = n => `Player ${n + 1}`, points = n => n === 1 ? "1 point" : `${n} points`;
+let passed = -Infinity; // when the turn last went to the other player
+
+function words() {
+  const h = game.happened, next = `${name(game.active)}, your turn.`;
+  if (game.winner !== null) return `${name(game.winner)} wins with ${points(game.banked[game.winner])}.`;
+  if (!h) return `${name(0)} begins.`;
+  if (h.what === "rolled") return `${name(h.by)} rolled a ${h.n}. Roll again, or hold.`;
+  if (h.what === "banked" && !h.points) return `${name(h.by)} passed without points. ${next}`;
+  return h.what === "lost" ? `${name(h.by)} rolled a 1 and lost ${h.points ? points(h.points) : "nothing"}. ${next}` : `${name(h.by)} banked ${points(h.points)}. ${next}`;
+}
+function draw() {
+  const over = game.winner !== null, had = document.activeElement;
+  document.querySelectorAll(".player").forEach((box, n) => {
+    box.classList.toggle("on", over ? n === game.winner : n === game.active);
+    box.querySelector("b").textContent = game.banked[n];
+    box.querySelector("small").textContent = over ? n === game.winner ? "Winner" : "" : n === game.active ? "Your turn" : "";
+    box.querySelector("i").style.width = `${Math.min(100, game.banked[n])}%`;
+  });
+  [...$("die").children].forEach((pip, n) => pip.classList.toggle("on", PIPS[game.last || 0].includes(n)));
+  $("die").classList.toggle("bad", game.last === 1);
+  $("die").setAttribute("aria-label", game.last ? `The die shows ${game.last}` : "The die has not been rolled");
+  $("turn").textContent = over ? "The game is over" : `This turn: ${game.turn}`;
+  $("said").textContent = words();
+  $("roll").disabled = over; $("hold").disabled = over;
+  if (had && had.disabled) (over ? $("fresh") : $("roll")).focus(); // a keyboard never loses its place
+}
+const twin = e => e.detail > 1 && performance.now() - passed < 500; // the second half of a double click must not play for the other player. A key always counts
+$("roll").onclick = e => {
+  if (twin(e)) return;
+  if (!game.roll()) return;
+  if (game.happened.what === "lost") passed = performance.now();
+  $("die").classList.remove("thrown"); void $("die").offsetWidth; $("die").classList.add("thrown"); draw();
+};
+$("hold").onclick = e => { if (!twin(e) && game.hold()) { passed = performance.now(); draw(); if (game.winner === null) $("roll").focus({ preventScroll:true }); } };
+$("fresh").onclick = () => { game.restart(); passed = -Infinity; draw(); };
+document.addEventListener("keydown", e => { if (e.repeat && e.target.tagName === "BUTTON") e.preventDefault(); }); // a key that is held down rolls once
+draw();
+</script>
+</body>
+</html>

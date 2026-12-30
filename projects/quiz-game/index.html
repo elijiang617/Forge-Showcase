@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' file:; style-src 'self' file:">
+<title>Ten Cards, a quiz</title>
+<link rel="stylesheet" href="style.css">
+<body>
+<main id="game">
+  <header>
+    <h1>Ten Cards</h1>
+    <p id="score" aria-live="polite"></p>
+  </header>
+  <ol id="track" aria-label="Progress"></ol>
+  <section id="stage" tabindex="-1"></section>
+  <footer>
+    <p id="keys"></p>
+    <button id="restart" type="button">Start over <kbd>R</kbd></button>
+  </footer>
+</main>
+<noscript><p class="fault">This game needs JavaScript. Turn it on and load the page again.</p></noscript>
+<script src="questions.js"></script>
+<script src="quiz.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

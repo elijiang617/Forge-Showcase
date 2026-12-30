@@ -1,0 +1,299 @@
+{
+ "rows": [
+  {
+   "slug": "quiz-game",
+   "wish": "Make me a quiz game.",
+   "state": "draft",
+   "says": "Ready in Forge. Waits for the owner's agreement",
+   "did": {
+    "planned": false,
+    "approved": false,
+    "built": false,
+    "launched": false,
+    "reviewed": false,
+    "first pass": false,
+    "corrected pass": false,
+    "blocked": false
+   },
+   "starts": {
+    "codex": 0,
+    "claude": 0
+   },
+   "corrections": 0,
+   "seconds": null,
+   "scores": {}
+  },
+  {
+   "slug": "aim-trainer",
+   "wish": "Make me an aim trainer.",
+   "state": "draft",
+   "says": "Ready in Forge. Waits for the owner's agreement",
+   "did": {
+    "planned": false,
+    "approved": false,
+    "built": false,
+    "launched": false,
+    "reviewed": false,
+    "first pass": false,
+    "corrected pass": false,
+    "blocked": false
+   },
+   "starts": {
+    "codex": 0,
+    "claude": 0
+   },
+   "corrections": 0,
+   "seconds": null,
+   "scores": {}
+  },
+  {
+   "slug": "study-planner",
+   "wish": "Make me a study planner.",
+   "state": "draft",
+   "says": "Ready in Forge. Waits for the owner's agreement",
+   "did": {
+    "planned": false,
+    "approved": false,
+    "built": false,
+    "launched": false,
+    "reviewed": false,
+    "first pass": false,
+    "corrected pass": false,
+    "blocked": false
+   },
+   "starts": {
+    "codex": 0,
+    "claude": 0
+   },
+   "corrections": 0,
+   "seconds": null,
+   "scores": {}
+  },
+  {
+   "slug": "game-inventory",
+   "wish": "Build an app to track my game inventory.",
+   "state": "draft",
+   "says": "Ready in Forge. Waits for the owner's agreement",
+   "did": {
+    "planned": false,
+    "approved": false,
+    "built": false,
+    "launched": false,
+    "reviewed": false,
+    "first pass": false,
+    "corrected pass": false,
+    "blocked": false
+   },
+   "starts": {
+    "codex": 0,
+    "claude": 0
+   },
+   "corrections": 0,
+   "seconds": null,
+   "scores": {}
+  },
+  {
+   "slug": "math-challenge",
+   "wish": "Make a timed math challenge.",
+   "state": "draft",
+   "says": "Ready in Forge. Waits for the owner's agreement",
+   "did": {
+    "planned": false,
+    "approved": false,
+    "built": false,
+    "launched": false,
+    "reviewed": false,
+    "first pass": false,
+    "corrected pass": false,
+    "blocked": false
+   },
+   "starts": {
+    "codex": 0,
+    "claude": 0
+   },
+   "corrections": 0,
+   "seconds": null,
+   "scores": {}
+  },
+  {
+   "slug": "blender-stairs",
+   "wish": "Make procedural stairs in Blender.",
+   "state": "draft",
+   "says": "Ready in Forge. Waits for the owner's agreement",
+   "did": {
+    "planned": false,
+    "approved": false,
+    "built": false,
+    "launched": false,
+    "reviewed": false,
+    "first pass": false,
+    "corrected pass": false,
+    "blocked": false
+   },
+   "starts": {
+    "codex": 0,
+    "claude": 0
+   },
+   "corrections": 0,
+   "seconds": null,
+   "scores": {}
+  },
+  {
+   "slug": "article-organizer",
+   "wish": "Make an app to organize articles from a website.",
+   "state": "draft",
+   "says": "Ready in Forge. Waits for the owner's agreement",
+   "did": {
+    "planned": false,
+    "approved": false,
+    "built": false,
+    "launched": false,
+    "reviewed": false,
+    "first pass": false,
+    "corrected pass": false,
+    "blocked": false
+   },
+   "starts": {
+    "codex": 0,
+    "claude": 0
+   },
+   "corrections": 0,
+   "seconds": null,
+   "scores": {}
+  },
+  {
+   "slug": "memory-watcher",
+   "wish": "Show me why my Python app uses more memory over time.",
+   "state": "draft",
+   "says": "Ready in Forge. Waits for the owner's agreement",
+   "did": {
+    "planned": false,
+    "approved": false,
+    "built": false,
+    "launched": false,
+    "reviewed": false,
+    "first pass": false,
+    "corrected pass": false,
+    "blocked": false
+   },
+   "starts": {
+    "codex": 0,
+    "claude": 0
+   },
+   "corrections": 0,
+   "seconds": null,
+   "scores": {}
+  },
+  {
+   "slug": "log-cleaner",
+   "wish": "Help me safely share test logs.",
+   "state": "draft",
+   "says": "Ready in Forge. Waits for the owner's agreement",
+   "did": {
+    "planned": false,
+    "approved": false,
+    "built": false,
+    "launched": false,
+    "reviewed": false,
+    "first pass": false,
+    "corrected pass": false,
+    "blocked": false
+   },
+   "starts": {
+    "codex": 0,
+    "claude": 0
+   },
+   "corrections": 0,
+   "seconds": null,
+   "scores": {}
+  },
+  {
+   "slug": "self-driving-car",
+   "wish": "Make a simulated car that learns from camera images to drive on unfamiliar tracks.",
+   "state": "draft",
+   "says": "Ready in Forge. Waits for the owner's agreement",
+   "did": {
+    "planned": false,
+    "approved": false,
+    "built": false,
+    "launched": false,
+    "reviewed": false,
+    "first pass": false,
+    "corrected pass": false,
+    "blocked": false
+   },
+   "starts": {
+    "codex": 0,
+    "claude": 0
+   },
+   "corrections": 0,
+   "seconds": null,
+   "scores": {}
+  },
+  {
+   "slug": "pig-dice",
+   "wish": "Make a two-player Pig dice game.",
+   "state": "draft",
+   "says": "Ready in Forge. Waits for the owner's agreement",
+   "did": {
+    "planned": false,
+    "approved": false,
+    "built": false,
+    "launched": false,
+    "reviewed": false,
+    "first pass": false,
+    "corrected pass": false,
+    "blocked": false
+   },
+   "starts": {
+    "codex": 0,
+    "claude": 0
+   },
+   "corrections": 0,
+   "seconds": null,
+   "scores": {}
+  },
+  {
+   "slug": "chart-reader",
+   "wish": "Read a CSV of measurements and show useful charts and key numbers.",
+   "state": "draft",
+   "says": "Ready in Forge. Waits for the owner's agreement",
+   "did": {
+    "planned": false,
+    "approved": false,
+    "built": false,
+    "launched": false,
+    "reviewed": false,
+    "first pass": false,
+    "corrected pass": false,
+    "blocked": false
+   },
+   "starts": {
+    "codex": 0,
+    "claude": 0
+   },
+   "corrections": 0,
+   "seconds": null,
+   "scores": {}
+  }
+ ],
+ "funnel": {
+  "planned": 0,
+  "approved": 0,
+  "built": 0,
+  "launched": 0,
+  "reviewed": 0,
+  "first pass": 0,
+  "corrected pass": 0,
+  "blocked": 0
+ },
+ "starts": {
+  "codex": 0,
+  "claude": 0
+ },
+ "limits": {
+  "codex": 30,
+  "claude": 18
+ },
+ "projects": 12
+}

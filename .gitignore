@@ -1,0 +1,7 @@
+/build/
+/node_modules/
+__pycache__/
+*.pyc
+.venv/
+*.db
+last_run.tmp

@@ -1,0 +1,43 @@
+{
+  "name": "Chart reader",
+  "order": 12,
+  "version": "1.1.0",
+  "wish": "Read a CSV file with measurements and show me charts and the most important numbers.",
+  "how": "Codex-authored written specification → Claude Code development session",
+  "libraries": [
+    "Python",
+    "Tkinter"
+  ],
+  "start": "main.pyw",
+  "launch": {
+    "kind": "desktop program",
+    "file": "main.pyw"
+  },
+  "review": "First: needs work. Every confirmed finding is fixed, and no second review was done",
+  "tests": [
+    {
+      "name": "Numbers, files and chart data",
+      "with": "python",
+      "args": [
+        "-m",
+        "unittest",
+        "tests.test_data"
+      ]
+    },
+    {
+      "name": "The real window",
+      "with": "python",
+      "args": [
+        "-m",
+        "unittest",
+        "tests.test_window"
+      ]
+    }
+  ],
+  "not tested": [
+    "Other systems than Windows",
+    "Python 3.11 to 3.13, which the specification allows",
+    "A file that somebody really measured",
+    "A screen reader. The charts are pictures, and the same numbers are in two lists"
+  ]
+}

@@ -1,0 +1,27 @@
+Forge Showcase: which license applies to which part
+
+1. The example programs: MIT License
+
+   Each folder in "projects" that has a file LICENSE of its own is under the
+   MIT License in that file. So are the ZIPs of these programs, in "downloads"
+   and in the releases, apart from the software of others inside them (3).
+
+2. Everything else: all rights reserved
+
+   Copyright (c) 2026 Forge Showcase. All rights reserved.
+
+   This covers the design, texts, data, screenshots and other pictures of the
+   website, the folders "site", "pictures" and "tools", the name and branding
+   of Forge, and every folder in "projects" without a file LICENSE. You may
+   look at them here. You may not copy, change or pass them on without written
+   permission. GitHub's own terms also let its users view and fork a public
+   repository.
+
+   Forge itself, its code and its internal tools are not in this repository,
+   and nothing here gives a right to them.
+
+3. Software and data of others: their own licenses
+
+   They are listed in THIRD-PARTY.md. Their licenses are not changed by 1 or 2.
+
+Everything comes as it is, without any warranty.

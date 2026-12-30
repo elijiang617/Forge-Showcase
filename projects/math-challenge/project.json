@@ -1,0 +1,43 @@
+{
+  "name": "Math challenge",
+  "order": 5,
+  "version": "1.0.1",
+  "wish": "Build a timed math challenge.",
+  "how": "Codex-authored written specification → Claude Code development session",
+  "libraries": [
+    "Python",
+    "Tkinter"
+  ],
+  "start": "main.pyw",
+  "launch": {
+    "kind": "desktop program",
+    "file": "main.pyw"
+  },
+  "review": "First: needs work. Every confirmed finding is fixed, and no second review was done",
+  "tests": [
+    {
+      "name": "Questions, answers and time",
+      "with": "python",
+      "args": [
+        "-B",
+        "-m",
+        "unittest",
+        "tests.test_challenge"
+      ]
+    },
+    {
+      "name": "The window, beside the screen",
+      "with": "python",
+      "args": [
+        "-B",
+        "-m",
+        "unittest",
+        "tests.test_window"
+      ]
+    }
+  ],
+  "not tested": [
+    "Whether the levels fit an age: they are a first guess",
+    "A screen reader"
+  ]
+}

@@ -1,0 +1,154 @@
+{
+ "Network, reinforce, seed 1, 3.5 min": {
+  "short": {
+   "tracks": 20,
+   "laps": 13,
+   "crashes": 7,
+   "road driven": 0.856,
+   "metres off the middle": 2.12,
+   "seconds for a lap": 27.4
+  },
+  "tracks": [
+   {
+    "track": 1000,
+    "end": "crash",
+    "seconds": 18.1,
+    "share": 0.623,
+    "off": 2.08
+   },
+   {
+    "track": 1001,
+    "end": "lap",
+    "seconds": 27.3,
+    "share": 1.0,
+    "off": 2.13
+   },
+   {
+    "track": 1002,
+    "end": "lap",
+    "seconds": 28.9,
+    "share": 0.999,
+    "off": 2.2
+   },
+   {
+    "track": 1003,
+    "end": "lap",
+    "seconds": 27.2,
+    "share": 1.0,
+    "off": 2.13
+   },
+   {
+    "track": 1004,
+    "end": "lap",
+    "seconds": 28.0,
+    "share": 0.999,
+    "off": 2.17
+   },
+   {
+    "track": 1005,
+    "end": "crash",
+    "seconds": 14.0,
+    "share": 0.477,
+    "off": 2.0
+   },
+   {
+    "track": 1006,
+    "end": "lap",
+    "seconds": 31.3,
+    "share": 1.0,
+    "off": 2.22
+   },
+   {
+    "track": 1007,
+    "end": "crash",
+    "seconds": 11.7,
+    "share": 0.403,
+    "off": 2.0
+   },
+   {
+    "track": 1008,
+    "end": "lap",
+    "seconds": 28.3,
+    "share": 1.0,
+    "off": 2.19
+   },
+   {
+    "track": 1009,
+    "end": "lap",
+    "seconds": 22.6,
+    "share": 0.998,
+    "off": 2.13
+   },
+   {
+    "track": 1010,
+    "end": "lap",
+    "seconds": 25.0,
+    "share": 1.0,
+    "off": 2.11
+   },
+   {
+    "track": 1011,
+    "end": "lap",
+    "seconds": 25.6,
+    "share": 1.0,
+    "off": 2.17
+   },
+   {
+    "track": 1012,
+    "end": "crash",
+    "seconds": 24.8,
+    "share": 0.879,
+    "off": 2.18
+   },
+   {
+    "track": 1013,
+    "end": "lap",
+    "seconds": 28.7,
+    "share": 1.0,
+    "off": 2.17
+   },
+   {
+    "track": 1014,
+    "end": "lap",
+    "seconds": 27.9,
+    "share": 1.0,
+    "off": 2.17
+   },
+   {
+    "track": 1015,
+    "end": "crash",
+    "seconds": 8.0,
+    "share": 0.217,
+    "off": 1.83
+   },
+   {
+    "track": 1016,
+    "end": "crash",
+    "seconds": 16.7,
+    "share": 0.525,
+    "off": 2.06
+   },
+   {
+    "track": 1017,
+    "end": "lap",
+    "seconds": 27.0,
+    "share": 1.0,
+    "off": 2.2
+   },
+   {
+    "track": 1018,
+    "end": "lap",
+    "seconds": 28.1,
+    "share": 0.999,
+    "off": 2.18
+   },
+   {
+    "track": 1019,
+    "end": "crash",
+    "seconds": 27.5,
+    "share": 0.998,
+    "off": 2.18
+   }
+  ]
+ }
+}

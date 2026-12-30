@@ -1,0 +1,16 @@
+{
+  "name": "Aim trainer",
+  "order": 2,
+  "version": "1.1.0",
+  "wish": "Make me an aim trainer.",
+  "how": "Codex-authored written specification → Claude Code development session",
+  "libraries": ["Python", "pygame-ce"],
+  "start": "Start aim trainer.cmd",
+  "launch": {"kind": "desktop program", "file": "main.py", "python": ".venv"},
+  "review": "Twice: needs work. The findings of both are fixed. No third review was done",
+  "tests": [
+    {"name": "Rules", "with": "pygame", "args": ["-m", "unittest", "tests.test_aim"]},
+    {"name": "The window, drawn into memory", "with": "pygame", "args": ["-m", "unittest", "tests.test_window"]}
+  ],
+  "not tested": ["A person with a real mouse", "Screens above 100 % scaling and several screens", "Whether the levels feel right: the numbers are a first guess"]
+}

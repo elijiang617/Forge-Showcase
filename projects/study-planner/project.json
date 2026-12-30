@@ -1,0 +1,16 @@
+{
+  "name": "Study planner",
+  "order": 3,
+  "version": "1.2.0",
+  "wish": "Make me a study planner.",
+  "how": "Codex-authored written specification → Claude Code development session",
+  "libraries": ["React 19", "TypeScript", "Vite"],
+  "start": "dist/index.html",
+  "launch": {"kind": "web page", "file": "dist/index.html", "build": "pnpm install, then pnpm build"},
+  "review": "Twice: needs work. The first saw only a part of the files. The findings of both are fixed. No third review was done",
+  "tests": [
+    {"name": "Rules of the plan", "with": "node", "args": ["--test", "tests/plan.test.mjs"]},
+    {"name": "The built page in a real browser", "with": "node", "args": ["--test", "tests/page.test.mjs"]}
+  ],
+  "not tested": ["Firefox and Safari", "A screen reader, only the names it would read", "Two windows of the planner at the same time: the last one to save wins"]
+}

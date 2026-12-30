@@ -1,0 +1,40 @@
+:root { --table: #17463b; --edge: #0f332b; --card: #fbf6e9; --ink: #22281f; --soft: #5b6355; --line: #d8cfb6; --gold: #e9b949; --right: #1f7a4d; --right-bg: #dff1e4; --wrong: #b3372b; --wrong-bg: #f9e1dc; }
+* { box-sizing: border-box; margin: 0; }
+body { min-height: 100vh; background: radial-gradient(circle at 50% 20%, #20594b, var(--table) 60%, var(--edge)); color: var(--card); font: 17px/1.5 "Segoe UI", system-ui, sans-serif; }
+main { max-width: 680px; margin: 0 auto; padding: clamp(14px, 4vw, 40px); display: grid; gap: 18px; }
+header, footer { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; flex-wrap: wrap; }
+h1 { font: 600 clamp(24px, 6vw, 34px)/1.1 Georgia, serif; }
+#score { font-weight: 600; color: var(--gold); }
+#track { list-style: none; padding: 0; display: flex; gap: 6px; }
+#track li { flex: 1; height: 8px; border-radius: 4px; background: #ffffff2b; }
+#track li.now { background: #ffffffb0; }
+#track li.right { background: #7fd3a1; }
+#track li.wrong { background: repeating-linear-gradient(45deg, #f0978b 0 4px, #b3372b 4px 8px); }
+#stage { background: var(--card); color: var(--ink); border-radius: 14px; padding: clamp(18px, 5vw, 34px); box-shadow: 0 2px 0 #cfc5a8, 0 18px 40px #0005; outline: none; }
+.topic { color: var(--soft); font-size: 15px; }
+h2 { font: 600 clamp(20px, 5vw, 27px)/1.3 Georgia, serif; margin: 6px 0 20px; text-wrap: balance; }
+.answers { display: grid; gap: 10px; }
+.answers button { display: flex; gap: 14px; align-items: center; width: 100%; min-height: 52px; padding: 10px 14px; text-align: left; font: inherit; color: inherit; background: #fff; border: 2px solid var(--line); border-radius: 10px; cursor: pointer; }
+.answers button:hover:enabled { border-color: var(--table); }
+.answers b { flex: none; width: 28px; height: 28px; display: grid; place-items: center; border-radius: 6px; background: var(--line); font-size: 15px; }
+.answers button:disabled { cursor: default; color: inherit; opacity: .72; }
+.answers button.right { opacity: 1; border-color: var(--right); background: var(--right-bg); }
+.answers button.wrong { opacity: 1; border-color: var(--wrong); background: var(--wrong-bg); }
+.answers i { margin-left: auto; font-style: normal; font-weight: 600; }
+.why { margin: 18px 0; min-height: 3em; }
+.why strong { display: block; }
+.go { font: 600 17px "Segoe UI", system-ui, sans-serif; background: var(--table); color: var(--card); border: 0; border-radius: 10px; padding: 13px 22px; cursor: pointer; }
+.go:hover { background: var(--edge); }
+:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }
+#stage:focus-visible { outline: none; }
+#restart { font: inherit; font-size: 15px; background: none; border: 1px solid #ffffff60; border-radius: 8px; padding: 7px 12px; color: inherit; cursor: pointer; }
+#keys { font-size: 15px; color: #cfe0d8; }
+kbd { font: inherit; border: 1px solid currentColor; border-radius: 4px; padding: 0 5px; opacity: .8; }
+.big { font: 600 clamp(40px, 12vw, 64px)/1 Georgia, serif; }
+table { width: 100%; border-collapse: collapse; margin: 18px 0; }
+td, th { padding: 7px 0; border-bottom: 1px solid var(--line); text-align: left; font-weight: 400; }
+td:last-child { text-align: right; font-variant-numeric: tabular-nums; }
+.missed { padding: 0; list-style: none; display: grid; gap: 12px; margin: 10px 0 22px; }
+.fault { padding: 24px; background: var(--wrong-bg); color: var(--ink); }
+@media (max-width: 480px) { #keys { display: none; } }
+@media (prefers-reduced-motion: no-preference) { .fresh { animation: deal .22s ease-out; } @keyframes deal { from { transform: translateY(10px) rotate(-.4deg); opacity: .4; } } }

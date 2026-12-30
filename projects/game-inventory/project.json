@@ -1,0 +1,46 @@
+{
+  "name": "Game inventory",
+  "order": 4,
+  "version": "1.2.0",
+  "wish": "Track my game inventory.",
+  "how": "Codex-authored written specification → Claude Code development session",
+  "libraries": [
+    "Python",
+    "SQLite",
+    "Tkinter"
+  ],
+  "start": "main.pyw",
+  "launch": {
+    "kind": "desktop program",
+    "file": "main.pyw"
+  },
+  "package": {"arguments": ["[folder]/inventory.db"]},
+  "review": "Twice: needs work. The findings of both are fixed. No third review was done",
+  "tests": [
+    {
+      "name": "Data and rules",
+      "with": "python",
+      "args": [
+        "-B",
+        "-m",
+        "unittest",
+        "tests.test_store"
+      ]
+    },
+    {
+      "name": "The window, beside the screen",
+      "with": "python",
+      "args": [
+        "-B",
+        "-m",
+        "unittest",
+        "tests.test_window"
+      ]
+    }
+  ],
+  "not tested": [
+    "Opening the CSV file in Excel itself",
+    "More than a few thousand items",
+    "A screen reader"
+  ]
+}

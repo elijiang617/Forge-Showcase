@@ -1,0 +1,68 @@
+{
+  "name": "Self-driving car",
+  "order": 10,
+  "version": "0.3.2",
+  "wish": "A virtual car that learns from simulated camera images to complete unfamiliar tracks.",
+  "how": "Codex-authored written specification → Claude Code development session",
+  "libraries": [
+    "Python",
+    "NumPy",
+    "Tkinter",
+    "Gymnasium",
+    "PyTorch"
+  ],
+  "start": "main.pyw",
+  "launch": {
+    "kind": "desktop program, needs NumPy",
+    "file": "main.pyw"
+  },
+  "review": "Twice: needs work. The findings of both are fixed. No third review was done",
+  "tests": [
+    {
+      "name": "Track, physics, checkpoints, replay",
+      "with": "car",
+      "args": [
+        "-B",
+        "-m",
+        "unittest",
+        "tests.test_sim"
+      ]
+    },
+    {
+      "name": "Camera and finding the road",
+      "with": "car",
+      "args": [
+        "-B",
+        "-m",
+        "unittest",
+        "tests.test_camera"
+      ]
+    },
+    {
+      "name": "The window, beside the screen",
+      "with": "car",
+      "args": [
+        "-B",
+        "-m",
+        "unittest",
+        "tests.test_window"
+      ]
+    },
+    {
+      "name": "Learning task and short trainings",
+      "with": "car",
+      "args": [
+        "-B",
+        "-m",
+        "unittest",
+        "tests.test_learning"
+      ]
+    }
+  ],
+  "not tested": [
+    "A person driving it",
+    "A computer without a .venv in this folder",
+    "A long training",
+    "The network under other light, weather or road widths"
+  ]
+}

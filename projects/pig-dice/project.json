@@ -1,0 +1,42 @@
+{
+  "name": "Pig",
+  "order": 11,
+  "version": "1.1.0",
+  "wish": "Make a dice game for two people at one computer.",
+  "how": "Codex-authored written specification → Claude Code development session",
+  "libraries": [
+    "HTML",
+    "CSS",
+    "JavaScript"
+  ],
+  "start": "index.html",
+  "launch": {
+    "kind": "web page",
+    "file": "index.html"
+  },
+  "review": "First: needs work. Every confirmed finding is fixed, and no second review was done",
+  "tests": [
+    {
+      "name": "Rules with decided dice",
+      "with": "node",
+      "args": [
+        "--test",
+        "tests/rules.test.mjs"
+      ]
+    },
+    {
+      "name": "The page in a real browser",
+      "with": "node",
+      "args": [
+        "--test",
+        "tests/page.test.mjs"
+      ]
+    }
+  ],
+  "not tested": [
+    "Firefox and Safari",
+    "A screen reader, only the labels and messages it would read",
+    "A real touch screen",
+    "Whether it is fun: nobody has played it yet"
+  ]
+}

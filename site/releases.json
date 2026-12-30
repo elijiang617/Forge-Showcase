@@ -1,0 +1,682 @@
+{
+ "releases": [
+  {
+   "version": "Not released",
+   "tag": "",
+   "when": "",
+   "head": "Not released (branch feature/overnight, December 30, 2026)",
+   "changes": [
+    {
+     "name": "What you asked for stays in sight",
+     "points": [
+      "The plan quotes each of your wishes and names its check. Words that it left out are shown before you approve. The Reviewer gets your own words, and a missed wish never passes.",
+      "You see every version of a brief, from the plan over your edits to what was approved, and exactly what the Builder is sent.",
+      "A large idea is built in stages, each with its own approval. The last review looks at your first idea.",
+      "Each plan comes with a few things worth trying. Add one, or turn it down."
+     ]
+    },
+    {
+     "name": "How much of your plan is left",
+     "points": [
+      "The top bar shows each limit that a program reported, by its length: `5h 77% · Weekly 71% left`. Before, it showed only the highest number, as if it were your whole plan.",
+      "Click it for both numbers, a bar for each limit, when it starts again, when it was read, and Refresh. Choose Remaining or Used. Settings, the Companion, the classic window and the command line say the same.",
+      "Codex is asked without a model call. Claude Code names its limits only during a real step, so Forge keeps the last ones and says how old they are. Until then it says \"usage unavailable\".",
+      "Nothing is estimated. The safety checks before each step are unchanged and still read Codex anew."
+     ]
+    },
+    {
+     "name": "Safer builds",
+     "points": [
+      "**Undo a build**, and put it back. Later edits of yours are never overwritten.",
+      "Project checks run isolated: on a copy, without your other files, sign-ins or network. You can choose otherwise for a project.",
+      "The result keeps apart what was read, what ran, your wishes and how it looks.",
+      "Passwords with a quotation mark inside, in web addresses, and in JSON inside JSON are hidden from logs and prompts too.",
+      "A file you save is written whole or not at all, and never over Forge's own files."
+     ]
+    },
+    {
+     "name": "Files, running and Live View",
+     "points": [
+      "A Files tab, a card that says how to start the result, with Run, Stop and Restart, and Live View beside the conversation.",
+      "A Blender script runs in the background and shows a picture, counts, and its earlier results."
+     ]
+    },
+    {
+     "name": "Git",
+     "points": [
+      "A Git tab: save versions, get and send, branches, going back, a private repository and pull requests. Each is a click, and what leaves the computer is shown first. There is no force-push."
+     ]
+    },
+    {
+     "name": "Conversations and models",
+     "points": [
+      "Each role can have its own model and effort. A second model can answer the same message.",
+      "Conversations can be exported, continued in Codex or Claude Code, and imported.",
+      "Forge can suggest a model and effort, with the reason. It is off until you choose it.",
+      "Forge says whether Gemini, Ollama or LM Studio is installed. It uses none of them.",
+      "**Notes about tools:** choose a folder with short notes, and allow each one. At most three that fit go with a task."
+     ]
+    },
+    {
+     "name": "Showing a finished project",
+     "points": [
+      "**Add to Showcase**, on a project's page. You see each file and choose what may be seen. Forge copies only that, and refuses if a file changed after you looked.",
+      "**Your showcase website.** Put such a copy on the website, look at the pages on your computer, approve exactly these files, then publish. Nothing leaves your computer before the last step, and an unapproved version is never sent.",
+      "**Visit Showcase** in the sidebar and under About Forge. It says so if the website is not public yet.",
+      "Likely passwords and keys, and your user name in Windows paths, are hidden in the copy. You look at each picture yourself, because Forge cannot find secrets in one.",
+      "**Package** makes one ZIP with how to start it, whether an AI agent really built it through Forge, and a check sum. Nothing is published."
+     ]
+    },
+    {
+     "name": "Overview",
+     "points": [
+      "A Quality page for each project and for Forge, with what nobody measured.",
+      "History starts with where your work is: on this computer, in Git, on GitHub.",
+      "**Forge Companion**, a small window for a quick talk, off until you turn it on."
+     ]
+    },
+    {
+     "name": "Fixed",
+     "points": [
+      "A stopped step no longer shows a green tick. Changes shows every build of a task. Text that you did not send survives a restart.",
+      "Files that are only in OneDrive are no longer downloaded by looking at them.",
+      "An old backup brings back no permission that you took back since."
+     ]
+    }
+   ],
+   "features": [
+    {
+     "name": "Test scenarios for each project",
+     "about": "Forge suggests test scenarios from a project's purpose, features, risks and architecture, and the user chooses."
+    },
+    {
+     "name": "Testing and quality page",
+     "about": "A page for each project with its test results, what they cover, and what is untested."
+    },
+    {
+     "name": "The Reviewer gets the user's own words",
+     "about": "The review compares the result with the idea and the answers, and names what was asked and is missing."
+    },
+    {
+     "name": "What became of the idea",
+     "about": "The brief lists each wish and where it went: in the scope, left out, or a question."
+    },
+    {
+     "name": "Project map for the Planner",
+     "about": "Names, sizes and functions of the project's files, made without AI, within a limit."
+    },
+    {
+     "name": "Suggested project checks",
+     "about": "Forge recognizes the kind of project and offers the command that tests it."
+    },
+    {
+     "name": "Undo a build",
+     "about": "A copy of what a build may change, taken before it, and one button to go back."
+    },
+    {
+     "name": "Isolated project checks",
+     "about": "Checks run on a copy, without the user's other files, sign-ins or network."
+    },
+    {
+     "name": "Passed, with open points",
+     "about": "A result that names a known fault in place of a plain pass."
+    },
+    {
+     "name": "Large idea in steps",
+     "about": "The Planner splits a large idea into ordered steps, each with its own approval."
+    },
+    {
+     "name": "Forge Companion",
+     "about": "A small window above other programs with the same conversations, projects, approvals and Stop as the main window."
+    },
+    {
+     "name": "Export and handoff",
+     "about": "Export a conversation as Markdown, copy its context, or make a handoff prompt."
+    },
+    {
+     "name": "Continue in Codex or Claude",
+     "about": "Open the official app with the context, or offer the text to copy."
+    },
+    {
+     "name": "Import a conversation",
+     "about": "Take in a conversation or handoff document that the user provides."
+    },
+    {
+     "name": "Project record and where work is safe",
+     "about": "The first idea, builds, programs, how to start it, what is open, and whether the work is on this computer, in Git and on GitHub."
+    },
+    {
+     "name": "Benchmark Lab and Showcase",
+     "about": "A private gallery of finished projects, a list of tests to run, and evidence for each result."
+    },
+    {
+     "name": "File explorer and previews",
+     "about": "Browse the project and read files with syntax colors, with changed files marked."
+    },
+    {
+     "name": "Run, stop and restart an app",
+     "about": "Start the app with a command the user set."
+    },
+    {
+     "name": "Live preview",
+     "about": "A web app shown inside Forge."
+    },
+    {
+     "name": "External editors",
+     "about": "Open a file or the project in another program."
+    },
+    {
+     "name": "Commit, pull and push",
+     "about": "Each on a click. Uploads are shown and confirmed first."
+    },
+    {
+     "name": "Create a private repository",
+     "about": "Made with the user's GitHub sign-in, always private."
+    },
+    {
+     "name": "Git branches",
+     "about": "Create, switch, compare and merge branches, and see conflicts."
+    },
+    {
+     "name": "Pull requests",
+     "about": "Create one with a summary and test results."
+    },
+    {
+     "name": "History and recovery of versions",
+     "about": "See commits and restore an earlier version."
+    },
+    {
+     "name": "Link a conversation to a Git branch",
+     "about": "Optional. Forge stops if another branch is active."
+    },
+    {
+     "name": "GitHub automation for each project",
+     "about": "What Forge may do by itself in a project. Off by default."
+    },
+    {
+     "name": "Roles independent of providers",
+     "about": "The workflow asks who fills a role instead of naming a program."
+    },
+    {
+     "name": "Model for each role",
+     "about": "Choose provider and model for each role, in the composer and in Settings."
+    },
+    {
+     "name": "Reasoning effort for each role",
+     "about": "Choose how much a model thinks, for each role that supports it."
+    },
+    {
+     "name": "Several models in one conversation",
+     "about": "Change provider and model inside a conversation, or ask another for a second opinion, and keep the context."
+    },
+    {
+     "name": "AI Providers settings",
+     "about": "What is connected, on which plan, and with which models."
+    },
+    {
+     "name": "Smart Routing",
+     "about": "Suggests a model and effort for each role: Economy, Balanced, Quality or Manual."
+    },
+    {
+     "name": "Use less of the plan",
+     "about": "Fewer runs and no repeated text, with the use that the programs report."
+    },
+    {
+     "name": "Limits of your plans",
+     "about": "What is left of each limit of your Codex and Claude Code plans, as the programs report it."
+    },
+    {
+     "name": "Add to Showcase",
+     "about": "A checked copy of a finished project to show or give away, with only the files you looked at."
+    },
+    {
+     "name": "Showcase website",
+     "about": "Put finished projects on a public website, after you looked at the pages and approved exactly those files."
+    }
+   ]
+  },
+  {
+   "version": "0.4.2",
+   "tag": "v0.4.2",
+   "when": "2026-12-30T00:38:48-05:00",
+   "head": "0.4.2 (December 30, 2026)",
+   "changes": [
+    {
+     "name": "",
+     "points": [
+      "**No build can change your project's knowledge.** `FORGE.md`, saved reports, and the notes and instructions that Forge keeps are copied before a build and its checks, compared afterwards and put back, whichever provider worked. The review then fails. What the agent wrote waits under Knowledge for you to use, change or dismiss.",
+      "**Every agent gets your FORGE.md**: the assistant, the Planner, the Builder and the Reviewer, the same text and only once. A change made outside Forge reaches nobody until you accept it. Changing it cancels approvals that still wait. The most is 12,000 characters.",
+      "**Projects are a tree on the left**, with their pinned and recent conversations and branches. Search covers every project. Forge remembers what you left open.",
+      "**Threads**, a new first tab on the right, sorts every task and conversation by what it needs. Details show the steps with who did them, checks, changed files and the latest updates. You can reply, stop a step, or start one that you approved.",
+      "**Backup**: one each day that you use Forge, with the last seven kept, one before each update that changes the history, and one whenever you want. A restore checks the whole backup first, saves the present history, and brings back no approval.",
+      "A project whose folder moved can be pointed at the new one.",
+      "**Suggestions for FORGE.md.** What you decided in a conversation is offered with your own words, and a review can offer up to two facts that it noticed. Add, change or dismiss each one. Nothing is added by itself, a dismissed one stays away, and an assistant's idea is never shown as your decision.",
+      "**Each project has a page.** Click its name. *Progress* counts the goals that you wrote and ticked. *History* shows what happened, from Forge's records. *Reports* and *Tokens* are there too.",
+      "**Reports are saved in the project**, in its `Reports` folder, with one click or by themselves when a review ends. This is on for new projects and off for those you have. No file is replaced, and no build can change one.",
+      "**About Forge** shows Forge's own progress, what's new and the known problems, apart from your projects.",
+      "Forge saves the tokens that a program reports for each run, and adds them up by project, conversation, task, provider, model and step. Nothing is estimated.",
+      "With a long history, the window asks far less of the database, and nothing at all while nothing changes.",
+      "Plans no longer ask the Builder to change `FORGE.md` or `Reports`, which only you may change.",
+      "Threads keeps the name of your task while Forge corrects it.",
+      "Fixed: two windows that added to `FORGE.md` at once could lose a line. A report could be saved half. Changes in very long paths, and in files that another program holds, were missed. A plan ran although the project's folder was gone.",
+      "A damaged history is explained, with the way back to a backup.",
+      "Fixed \"[object Object]\" at the end of a task.",
+      "Fixed a report that said the agents ran when none did. A report now starts with the result."
+     ]
+    }
+   ],
+   "features": [
+    {
+     "name": "Threads panel",
+     "about": "A panel on the right that lists every task under Waiting on you, Working, Queued, Paused, Blocked, Idle, Completed and Archived."
+    },
+    {
+     "name": "Project tree in the sidebar",
+     "about": "Projects and their conversations in one tree on the left that opens and closes."
+    },
+    {
+     "name": "Project knowledge for every role",
+     "about": "The approved FORGE.md reaches the Planner, Builder and Reviewer in the same way."
+    },
+    {
+     "name": "Suggested knowledge updates",
+     "about": "Agents propose changes to FORGE.md, and only the user saves them."
+    },
+    {
+     "name": "Protected project knowledge",
+     "about": "No build can change FORGE.md, saved reports, or the notes and instructions that Forge keeps, whichever provider works."
+    },
+    {
+     "name": "Reports folder",
+     "about": "Forge makes a Reports folder in the project and saves a report there with one click."
+    },
+    {
+     "name": "Project history and changelog",
+     "about": "One history for each project in plain words, with its tests and evidence."
+    },
+    {
+     "name": "Back up and restore",
+     "about": "Save and bring back history, attachments, project settings and approved decisions, without any provider account."
+    },
+    {
+     "name": "Fast with a long history",
+     "about": "The window stays quick with hundreds of conversations."
+    },
+    {
+     "name": "Forge roadmap screen",
+     "about": "This tracker inside Forge, with filters, known issues and release notes."
+    },
+    {
+     "name": "Roadmap for each project",
+     "about": "The same view for an app built with Forge, kept in that project."
+    },
+    {
+     "name": "Reported token use",
+     "about": "The tokens that a program reports, saved with each run."
+    }
+   ]
+  },
+  {
+   "version": "0.4.1",
+   "tag": "v0.4.1",
+   "when": "2026-12-29T23:15:33-05:00",
+   "head": "0.4.1 (December 29, 2026)",
+   "changes": [
+    {
+     "name": "",
+     "points": [
+      "A project now has saved conversations. Messages and tasks appear in one place, and you can search, rename, pin, archive and delete conversations.",
+      "**Discuss** works. The assistant answers with your notes and the earlier conversation, and cannot change anything. Each answer shows what was sent. When an idea is settled, \"Plan this\" puts it in the message box.",
+      "**Plan** now keeps the brief as a plan. \"Go on to build\" takes it to the usual approval. **Build** works as before.",
+      "The Planner reads the conversation that a task was started in.",
+      "**Branch from here**, under every message, starts a new line of talk that knows everything up to that point. Nothing is copied, and neither side sees what the other says next. The list on the left shows branches under their conversation. A **subthread** is a branch for one task.",
+      "A long conversation is summarized instead of losing its oldest part. A summary is made only when the text no longer fits, is saved, and is shared by later branches. You can read it, and drop it if it is wrong. Making one is one more run of the assistant on your plan.",
+      "**Merge findings** brings the result of a branch back. The assistant drafts a list, or you write it yourself. You change it and approve it, and only then does it become one message in the parent. You can take it out again.",
+      "**Forge keeps apart who said what.** Your decisions, preferences and refusals, the assistant's suggestions, approved work, checked facts and open questions are saved as different things. Something counts as yours only if Forge finds it in your own words. Otherwise it stays a suggestion, and the page says so. A summary cannot drop your decision unless you changed it, and your project notes win over any conversation.",
+      "**Every answer names who wrote it**: the provider, the model, and how Forge knows. A later change of model renames nothing. Reports list it for each step. Earlier runs say \"model unknown\" unless the history proves the model.",
+      "**Attach files** to a message or an idea: text, and pictures for Codex. Forge refuses files that usually hold passwords, removes likely secrets from text, and never lets a file into another project.",
+      "The menu of each conversation now has New conversation and Merge findings.",
+      "Your earlier tasks become conversations the first time this version opens. Forge first copies the history to `backups` in its data folder. Version 0.4.0 can still open the changed history."
+     ]
+    }
+   ],
+   "features": [
+    {
+     "name": "Attachments",
+     "about": "Add files and images to a message where the provider supports them."
+    },
+    {
+     "name": "Persistent conversations",
+     "about": "Several saved conversations for each project, with follow-up requests that know the earlier work."
+    },
+    {
+     "name": "Discuss, Plan and Build modes",
+     "about": "Talk, plan without building, or run the whole flow."
+    },
+    {
+     "name": "Organize conversations",
+     "about": "Search, rename, pin, archive and delete."
+    },
+    {
+     "name": "Context limits and summaries",
+     "about": "Long conversations are shortened so that they cost less of the plan."
+    },
+    {
+     "name": "Who said what",
+     "about": "Keep the user's decisions, the assistant's suggestions, approved work and checked facts apart."
+    },
+    {
+     "name": "Conversation branches",
+     "about": "Branch from any earlier message or open a subthread, in an expandable tree."
+    },
+    {
+     "name": "Merge findings into the parent",
+     "about": "Forge drafts a summary of a branch, and the owner edits and approves it."
+    },
+    {
+     "name": "Who made each answer",
+     "about": "Every answer shows the provider and model that wrote it."
+    }
+   ]
+  },
+  {
+   "version": "0.4.0",
+   "tag": "v0.4.0",
+   "when": "2026-12-29T21:21:38-05:00",
+   "head": "0.4.0 (December 29, 2026)",
+   "changes": [
+    {
+     "name": "",
+     "points": [
+      "`Forge.pyw` and the desktop shortcut now open a new window. It does everything the old one does, in three panels that collapse and resize: real and demo tasks, brief editing, questions, steps by hand, the inbox, reports, adding projects and all project settings. New are light and dark themes, a live activity list, FORGE.md beside the task, keyboard shortcuts and an isolated preview. The old window stays as `Forge classic.pyw`, and opens by itself if pywebview is not installed.",
+      "Before a real step, the engine side of Forge itself checks your agreement, whatever the page asks.",
+      "Each role, such as Planner, Builder or Reviewer, can now have its own provider and model. The defaults are the same as before.",
+      "Added a feature tracker to the roadmap, and rules for branches and for several development sessions.",
+      "New desktop projects can start with a shared FORGE.md guide. Create or edit it under Settings > Folder and Git.",
+      "Connect a GitHub repository or check an existing connection without uploading files.",
+      "Added shared project documentation: `FORGE.md` as the starting point, and the `docs` folder.",
+      "Fixed saving FORGE.md, which changed every line ending to the Windows style, so Git could show the whole file as changed."
+     ]
+    }
+   ],
+   "features": [
+    {
+     "name": "New window framework",
+     "about": "Forge's own page in a Windows window through pywebview, with no web server."
+    },
+    {
+     "name": "New workspace shell",
+     "about": "Everything the older window does, in three panels."
+    },
+    {
+     "name": "Collapsible and resizable sidebars",
+     "about": "Both sides collapse, resize with mouse or keys, and become drawers when space is short."
+    },
+    {
+     "name": "Dark and light themes",
+     "about": "Two themes with the same meaning for each color."
+    },
+    {
+     "name": "Remembered layout",
+     "about": "Panel sizes, open panels, theme and last project come back."
+    },
+    {
+     "name": "Keyboard shortcuts",
+     "about": "Common actions without the mouse."
+    },
+    {
+     "name": "Editable FORGE.md",
+     "about": "A shared guide in each project, created with it and offered to planning."
+    },
+    {
+     "name": "Connect a repository",
+     "about": "Check access and add origin."
+    }
+   ]
+  },
+  {
+   "version": "0.3.2",
+   "tag": "v0.3.2",
+   "when": "2026-12-29T19:22:01-05:00",
+   "head": "0.3.2 (December 30, 2026)",
+   "changes": [
+    {
+     "name": "",
+     "points": [
+      "Opening and saving Permissions no longer changes a project check whose name holds a colon.",
+      "The timeline no longer says that you approved an automatic correction yourself.",
+      "Fixed a window test that failed on Windows because of the path separator."
+     ]
+    }
+   ],
+   "features": []
+  },
+  {
+   "version": "0.3.1",
+   "tag": "",
+   "when": "",
+   "head": "0.3.1 (December 30, 2026, not tagged)",
+   "changes": [
+    {
+     "name": "",
+     "points": [
+      "Added automatic corrections: up to three for each task, inside what you approved, each with its tests and its own review. You can turn them off for a project.",
+      "Added an activity timeline that shows each step, what went wrong and what each correction changed.",
+      "A correction is now reviewed against everything asked for before it, so a fix cannot quietly break earlier work.",
+      "Fixed the approval screen, where a long folder path could squeeze the prompt until it could not be read.",
+      "Fixed text that disappeared while you typed, when the account check or another job finished."
+     ]
+    }
+   ],
+   "features": [
+    {
+     "name": "Automatic corrections",
+     "about": "Up to three fixes inside what was approved, each tested and reviewed."
+    },
+    {
+     "name": "Execution timeline",
+     "about": "Each step, what was sent and what came back."
+    }
+   ]
+  },
+  {
+   "version": "0.3.0",
+   "tag": "",
+   "when": "",
+   "head": "0.3.0 (December 30, 2026, not tagged because of the two window problems fixed in 0.3.1)",
+   "changes": [
+    {
+     "name": "",
+     "points": [
+      "Added the desktop window, a desktop shortcut and `Forge.pyw`.",
+      "The build is followed by the review without another click.",
+      "Moved history to `%USERPROFILE%\\.forge`. Inside the Claude app, Windows kept the old AppData folder private, so a double-clicked Forge could not see it.",
+      "Fixed the change record of new files, which showed a blank line that was never there.",
+      "The reviewer no longer suggests approving a finished build.",
+      "Added a test that hooks in personal or project settings never run in a build."
+     ]
+    }
+   ],
+   "features": []
+  },
+  {
+   "version": "0.2.0",
+   "tag": "v0.2.0",
+   "when": "2026-12-29T19:22:01-05:00",
+   "head": "0.2.0 (December 29, 2026)",
+   "changes": [
+    {
+     "name": "",
+     "points": [
+      "Real Codex and Claude Code runs, on your subscriptions only. There is no API mode.",
+      "Pause at plan limits, with a new approval before a build continues.",
+      "Any step can be handed to you and taken back.",
+      "Separate projects with their own folder, instructions, knowledge, inbox, history, agents, permissions, checks and MCP connections.",
+      "Tested live on Windows: plan, build, review, one correction and a passing second review."
+     ]
+    }
+   ],
+   "features": [
+    {
+     "name": "Plan, approve, build and review",
+     "about": "Codex plans, the owner approves, Claude Code builds and Codex reviews."
+    },
+    {
+     "name": "Subscription-only running",
+     "about": "Forge confirms the plan sign-in before each real step and has no paid mode."
+    },
+    {
+     "name": "Approvals and project isolation",
+     "about": "An approval covers exact text, folder, tools and checks. Each project has its own settings and history."
+    },
+    {
+     "name": "History and recovery",
+     "about": "Every step is saved. Work cut off by a crash is marked and never restarted by itself."
+    },
+    {
+     "name": "Handoff and inbox",
+     "about": "Any step can be done by hand in the official app, and briefs can come from a Codex chat."
+    }
+   ]
+  },
+  {
+   "version": "0.1.0",
+   "tag": "v0.1.0",
+   "when": "2026-12-29T19:22:01-05:00",
+   "head": "0.1.0 (December 29, 2026)",
+   "changes": [
+    {
+     "name": "",
+     "points": [
+      "Plan, approve, build, review and report, with offline stand-ins.",
+      "Markdown inbox for briefs written in a Codex chat."
+     ]
+    }
+   ],
+   "features": []
+  }
+ ],
+ "problems": [
+  [
+   "What was built on December 30 was tried with stand-ins, throwaway folders and a hidden browser",
+   "No person has used it, and no real agent has run with it",
+   "The first real use needs the owner"
+  ],
+  [
+   "A project check that needs an installed package or the internet cannot run isolated",
+   "It fails with a reason. The user can choose their own rights for a project",
+   "An environment for each project is proposed"
+  ],
+  [
+   "Copies for undo, and scenes from Blender, are not in the backup",
+   "After a restore on another computer, old builds cannot be undone there",
+   "They can be large"
+  ],
+  [
+   "Notes about tools are found by their words",
+   "A note that does not fit can be offered. In 14 fresh wishes this happened twice",
+   "The approval shows them, with *Leave out*"
+  ],
+  [
+   "No proof of plan use after a run",
+   "Forge confirms the sign-in and billing source, and reads Codex usage before a run, but cannot show what a run used",
+   "the owner asked for independent verification"
+  ],
+  [
+   "The new window has made one full real task, and 12 real runs without a build",
+   "Scripts drove them. Corrections, limits and stopping are tested there with stand-ins only",
+   "More real use"
+  ],
+  [
+   "Discuss has had few real answers",
+   "A real conversation at the normal limit of 40,000 characters is untested",
+   "More real use"
+  ],
+  [
+   "Two real summaries have been made",
+   "Both were good, and the second was made with the check of who said what. Each behavior was tried once",
+   "Testing"
+  ],
+  [
+   "Two real reviews were asked for facts for FORGE.md",
+   "One offered a useful fact, one offered none. Too few to say how often it helps",
+   "More real use"
+  ],
+  [
+   "A task of several calls can pass its tests and still miss a promise",
+   "A real review caught one. Tests written by the Builder can share its blind spot",
+   "Add a project check for what matters most"
+  ],
+  [
+   "Codex does not say which model it used",
+   "Forge shows the chosen model, or Codex's default at that time, and says how it knows",
+   "Codex would have to report it"
+  ],
+  [
+   "A blocked page can still receive one request",
+   "Nothing is shown and Forge's page stays, but the other address sees a visit",
+   "How the browser part cancels a page"
+  ],
+  [
+   "A real pause, handoff and MCP connection are untested",
+   "They may fail the first time",
+   "See Testing"
+  ]
+ ],
+ "next": [
+  {
+   "name": "Lasting development knowledge",
+   "about": "Lessons and skills that stay useful across projects, conversations, models and updates. The user can read, change, delete, back up and export them.",
+   "priority": "High",
+   "status": "In progress"
+  },
+  {
+   "name": "Roblox Studio",
+   "about": "Work on a live place under strict rules.",
+   "priority": "High",
+   "status": "In progress"
+  },
+  {
+   "name": "Stable release",
+   "about": "Forge as a personal development platform.",
+   "priority": "High",
+   "status": "Planned"
+  },
+  {
+   "name": "Parallel work in Git worktrees",
+   "about": "Several tasks at once, each in its own folder and branch.",
+   "priority": "Medium",
+   "status": "In progress"
+  },
+  {
+   "name": "More providers",
+   "about": "Gemini, Ollama, LM Studio and others.",
+   "priority": "Medium",
+   "status": "In progress"
+  },
+  {
+   "name": "Blender and assets",
+   "about": "Create and manage models.",
+   "priority": "Medium",
+   "status": "In progress"
+  },
+  {
+   "name": "Live connections",
+   "about": "One way to look into, change, test and restore a running program, first for Roblox Studio and Blender.",
+   "priority": "Medium",
+   "status": "In progress"
+  },
+  {
+   "name": "Forge Academy",
+   "about": "Forge names its weak skills, offers lessons and exercises, and shows progress in unfamiliar projects.",
+   "priority": "Low",
+   "status": "In progress"
+  },
+  {
+   "name": "Practice mode",
+   "about": "Forge practices within limits that you set: time, subjects, agents, runs and computer.",
+   "priority": "Low",
+   "status": "In progress"
+  }
+ ]
+}
